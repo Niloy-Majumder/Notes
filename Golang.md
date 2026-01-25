@@ -1,4 +1,3 @@
-
 ## Introduction to Go
 
 - Go (Golang): Open-source language by Google, designed for simplicity, readability, and efficiency.
