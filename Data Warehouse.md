@@ -37,6 +37,14 @@ Take Raw Data and Transform into meaningful Insights for better decisions and st
 | Usage        | Not Defined Yet | Specific and ready to be used |
 | Users        | Data Scientist  | Business and IT               |
 
+
+## OLTP vs OLAP
+
+**Online Transaction Processing :** Used by application databases to process day-to-day transactions. *Examples:* Creating an account,Placing an order, Updating payment information,  Transferring money.
+
+**Online Analytical Processing :** Used by Data Warehouses to analyze large amounts of data. *Examples:* Calculate yearly revenue, Analyze customer behavior, Generate monthly sales reports, Identify top-performing products.
+
+
 ## ETL Pipeline
 
 A Data Warehouse generally follows an ETL or ELT pipeline.
@@ -72,3 +80,16 @@ Two Types of Staging Layer:
 
 - **Temporary Staging Layer :** After every ETL it is truncated.
 - **Persistent Staging Layer :** Never Truncating the Staging layer
+
+### Data Marts
+
+A Data Mart is a smaller, subject-oriented subset of a Data Warehouse designed for a particular department or business function.
+
+Why use Data Marts?
+
+- Department-specific reporting.
+- **Different Datasets for Different Tools, Departments, Regions**
+- Simplified data access.
+- Better organization of analytical datasets.
+- Controlled access to business information.
+
