@@ -93,3 +93,55 @@ Why use Data Marts?
 - Better organization of analytical datasets.
 - Controlled access to business information.
 
+## Dimensional Modelling
+
+Dimensional Modelling is a data modelling technique/method used in Data Warehouses to organize data in a way that makes it easier to query, analyze, and generate business reports.
+
+It focuses on organizing data into two major types of tables:
+
+1. **Fact Tables** – Store measurable business events and metrics.
+2. **Dimension Tables** – Store descriptive information that provides context to those events.
+
+![[Pasted image 20261219123228.png|654]]
+
+### Facts
+
+- Foundation of DWH
+- Key Measurements
+- Aggregated and Analyzed
+
+It is not very easy to understand which is fact table and which is dimension table But, Usually in a Fact Table
+- Data is Aggregatable(numeric values), meaning if we add the data it makes sense. Like if we add all the sales(price) it will give the overall sell of the time period, or total sold units etc.
+- They are measurable rather than descriptive
+- These are event or transactional data
+- Usually have date/time in the fact table but the date/time is not a fact
+
+> Fact Table Consists: Primary Key, Multiple Foreign Key and Facts
+
+**Grain :** This is the most atomic level in our fact table. It defines the level of detail represented by each row in a Fact Table
+
+### Dimensions
+
+- Categorizes Facts
+- Supportive and Descriptive
+- Filtering, Grouping and Labeling
+
+In a Dimension Table Usually, 
+- There are Non Aggregabale Data. Meaning, Suppose we add products, that doesn't makes sense.
+- These are descriptive in nature supporting the fact table
+- The data here is more static
+
+### Star Schema
+
+In a Star Schema, one central Fact Table is directly connected to multiple Dimension Tables.
+
+![[Pasted image 20261219132141.png|651]]
+
+Star Schema will usually have data redundancy as they are mostly de-normalized
+### Snowflake Schema
+
+In a Snowflake Schema, Dimension Tables are further normalized into related tables.
+
+![[Pasted image 20261219132737.png|661]]
+
+*We can say that a star schema is a special case of snowflake schema (where normalization is not needed)* 
